@@ -305,7 +305,7 @@ export const fieldLocaleMessages = {
   },
   'vi-VN': {
     moneySymbol: '₫',
-    'tableForm.inputPlaceholder': 'nhập dữ liệu',
+    'tableForm.inputPlaceholder': 'Vui lòng nhập',
     'tableForm.selectPlaceholder': 'Vui lòng chọn',
     'field.colorPicker.recommended': 'Đề xuất',
     'switch.open': 'mở',
